@@ -246,7 +246,7 @@ write_env() {
   case "$IMAGE_MODE" in
     dev)         info "Image mode: ${C_RED}development${C_END}" ;;
     pre-release) info "Image mode: ${C_YELLOW}pre-release${C_END}" ;;
-    *)           info "Image mode: ${C_GREEN}latest 2.0${C_END}" ;;
+    *)           info "Image mode: ${C_GREEN}latest 2.x${C_END}" ;;
   esac
 
   cat > .env << EOF
