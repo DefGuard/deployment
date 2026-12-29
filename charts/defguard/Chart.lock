@@ -4,9 +4,9 @@ dependencies:
   version: 18.7.11
 - name: defguard-proxy
   repository: https://defguard.github.io/deployment
-  version: 2.2.1
+  version: 2.2.2
 - name: defguard-gateway
   repository: https://defguard.github.io/deployment
   version: 2.2.0
-digest: sha256:4fcc5de5496158a5771c223aebaa55560f7c551795f4e3a78dd62671107a6114
-generated: "2026-11-27T10:06:32.282112+01:00"
+digest: sha256:2b5ade8452b882f41a0faab3a6b096c8aabfba2d668085ca7147b47f46a49beb
+generated: "2026-12-29T12:29:52.408972738+01:00"
