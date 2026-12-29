@@ -1665,6 +1665,17 @@ entries:
     version: 0.1.2
   defguard-proxy:
   - apiVersion: v2
+    appVersion: 2.2.2
+    created: "2026-12-29T12:18:52.564629526+01:00"
+    description: Defguard Edge is a public-facing proxy for Defguard Core.
+    digest: a1a7d8c0daa46df15f06432a02c7f5d035ea02223e9623b3240f341c39d91a79
+    icon: https://defguard.net/favicon/favicon-512x512.png
+    name: defguard-proxy
+    type: application
+    urls:
+    - https://github.com/DefGuard/deployment/releases/download/defguard-proxy-2.2.2/defguard-proxy-2.2.2.tgz
+    version: 2.2.2
+  - apiVersion: v2
     appVersion: 2.2.1
     created: "2026-11-27T10:05:01.134432876+01:00"
     description: Defguard Edge is a public-facing proxy for Defguard Core.
@@ -2002,4 +2013,4 @@ entries:
     urls:
     - https://github.com/DefGuard/deployment/releases/download/defguard-proxy-0.1.0/defguard-proxy-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-27T10:07:32.450302719+01:00"
+generated: "2026-12-29T12:18:52.564830724+01:00"
