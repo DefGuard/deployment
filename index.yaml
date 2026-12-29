@@ -2,6 +2,31 @@ apiVersion: v1
 entries:
   defguard:
   - apiVersion: v2
+    appVersion: 2.2.2
+    created: "2026-12-29T12:35:04.44572945+01:00"
+    dependencies:
+    - condition: postgresql.enabled
+      name: postgresql
+      repository: https://charts.bitnami.com/bitnami
+      version: 18.7.11
+    - condition: defguard-proxy.enabled
+      name: defguard-proxy
+      repository: https://defguard.github.io/deployment
+      version: 2.2.2
+    - condition: defguard-gateway.enabled
+      name: defguard-gateway
+      repository: https://defguard.github.io/deployment
+      version: 2.2.0
+    description: Defguard is an open-source enterprise WireGuard VPN with MFA and
+      SSO.
+    digest: dd3735e78741ebbe7084cd4b455212390d8602359668f845fc4f4392464c2d98
+    icon: https://defguard.net/favicon/favicon-512x512.png
+    name: defguard
+    type: application
+    urls:
+    - https://github.com/DefGuard/deployment/releases/download/defguard-2.2.2/defguard-2.2.2.tgz
+    version: 2.2.2
+  - apiVersion: v2
     appVersion: 2.2.1
     created: "2026-11-27T10:07:32.449848667+01:00"
     dependencies:
@@ -2013,4 +2038,4 @@ entries:
     urls:
     - https://github.com/DefGuard/deployment/releases/download/defguard-proxy-0.1.0/defguard-proxy-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-29T12:18:52.564830724+01:00"
+generated: "2026-12-29T12:35:04.446434493+01:00"
