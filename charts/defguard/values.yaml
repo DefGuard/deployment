@@ -81,6 +81,14 @@ serviceAccount:
 tolerations: []
 # defguard-core additional ENV config from config map
 additionalEnvFromConfigMap: ""
+# additional Kubernetes objects to deploy with the release, as maps or strings; templates are rendered
+extraObjects: []
+# - apiVersion: v1
+#   kind: ConfigMap
+#   metadata:
+#     name: '{{ include "defguard.fullname" . }}-extra'
+#   data:
+#     key: value
 
 #
 # sub-chart bitnami/postgresql

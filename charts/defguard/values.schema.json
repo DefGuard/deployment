@@ -994,6 +994,15 @@
       "title": "existingOpenIdSecret",
       "type": "string"
     },
+    "extraObjects": {
+      "description": "additional Kubernetes objects to deploy with the release, as maps or strings; templates are rendered",
+      "items": {
+        "required": []
+      },
+      "required": [],
+      "title": "extraObjects",
+      "type": "array"
+    },
     "fullnameOverride": {
       "default": "",
       "description": "Defguard full name override",
@@ -1478,6 +1487,7 @@
     "serviceAccount",
     "tolerations",
     "additionalEnvFromConfigMap",
+    "extraObjects",
     "postgresql",
     "defguard-proxy",
     "defguard-gateway"
